@@ -40,7 +40,7 @@
  },
  {
   "made": "2026-11-03",
-  "status": "pending",
+  "status": "hit",
   "unit": "INR per USD",
   "kind": "price",
   "id": "fx_usdinr_20261203",
@@ -54,11 +54,15 @@
   "method": "Random walk, volatility from 279 daily changes",
   "mean": 94.91,
   "lo": 92.14018014170169,
-  "hi": 97.76308322977884
+  "hi": 97.76308322977884,
+  "actual": 92.97,
+  "actualObservation": "fx_usdinr_20261203",
+  "resolved": "2026-12-04",
+  "error": 0.02086694632677205
  },
  {
   "made": "2026-11-03",
-  "status": "pending",
+  "status": "hit",
   "unit": "per million tokens",
   "kind": "price",
   "id": "or_median_output_20261203",
@@ -75,11 +79,15 @@
   "method": "Random walk, volatility from a default 2%/day (too little history)",
   "mean": 2,
   "lo": 1.6702051432280685,
-  "hi": 2.394915388818076
+  "hi": 2.394915388818076,
+  "actual": 2.125,
+  "actualObservation": "or_openrouter_output_20261204",
+  "resolved": "2026-12-04",
+  "error": -0.058823529411764705
  },
  {
   "made": "2026-11-03",
-  "status": "pending",
+  "status": "miss",
   "unit": "per GPU-hour",
   "kind": "price",
   "id": "vast_h100_20261203",
@@ -97,6 +105,71 @@
   "method": "Random walk, volatility from a default 2%/day (too little history)",
   "mean": 2.4,
   "lo": 2.004246171873682,
-  "hi": 2.873898466581691
+  "hi": 2.873898466581691,
+  "actual": 3.33,
+  "actualObservation": "vast_h100_20261204",
+  "resolved": "2026-12-04",
+  "error": -0.2792792792792793
+ },
+ {
+  "made": "2026-12-04",
+  "status": "pending",
+  "unit": "INR per USD",
+  "kind": "price",
+  "id": "fx_usdinr_20270103",
+  "label": "Rupees per US dollar, 2027-01-03",
+  "target": {
+   "entity_id": "india",
+   "metric_id": "fx_rate",
+   "dims": {},
+   "period": "2027-01-03"
+  },
+  "method": "Random walk, volatility from 302 daily changes",
+  "mean": 92.97,
+  "lo": 90.22041225241274,
+  "hi": 95.80338511220725
+ },
+ {
+  "made": "2026-12-04",
+  "status": "pending",
+  "unit": "per million tokens",
+  "kind": "price",
+  "id": "or_median_output_20270103",
+  "label": "OpenRouter median output price, 2027-01-03",
+  "target": {
+   "entity_id": "openrouter",
+   "metric_id": "llm_api_price_median",
+   "dims": {
+    "direction": "output"
+   },
+   "currency": "USD",
+   "period": "2027-01-03"
+  },
+  "method": "Random walk, volatility from a default 2%/day (too little history)",
+  "mean": 2.125,
+  "lo": 1.7745929646798226,
+  "hi": 2.544597600619206
+ },
+ {
+  "made": "2026-12-04",
+  "status": "pending",
+  "unit": "per GPU-hour",
+  "kind": "price",
+  "id": "vast_h100_20270103",
+  "label": "H100 on Vast.ai, median, 2027-01-03",
+  "target": {
+   "entity_id": "h100",
+   "metric_id": "gpu_rental_price",
+   "dims": {
+    "provider": "vast_ai",
+    "contract": "marketplace"
+   },
+   "currency": "USD",
+   "period": "2027-01-03"
+  },
+  "method": "Random walk, volatility from a default 2%/day (too little history)",
+  "mean": 3.33,
+  "lo": 2.780891563474734,
+  "hi": 3.9875341223820966
  }
 ]
