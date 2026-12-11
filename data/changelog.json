@@ -1,5 +1,186 @@
 [
  {
+  "at": "2026-12-11T19:35:58.075Z",
+  "kind": "ingest",
+  "title": "Data update: edgar +14 (6 revised), openrouter +23, eia +45, epoch +0 (2 revised), gpu +4, fx +29",
+  "feeds": [
+   {
+    "feed": "edgar",
+    "ok": true,
+    "added": 14,
+    "revised": 6
+   },
+   {
+    "feed": "openrouter",
+    "ok": true,
+    "added": 23,
+    "revised": 0
+   },
+   {
+    "feed": "eia",
+    "ok": true,
+    "added": 45,
+    "revised": 0
+   },
+   {
+    "feed": "epoch",
+    "ok": true,
+    "added": 0,
+    "revised": 2
+   },
+   {
+    "feed": "gpu",
+    "ok": true,
+    "added": 4,
+    "revised": 0
+   },
+   {
+    "feed": "models",
+    "ok": true,
+    "added": 0,
+    "revised": 0
+   },
+   {
+    "feed": "fx",
+    "ok": true,
+    "added": 29,
+    "revised": 0
+   }
+  ],
+  "revisions": [
+   {
+    "id": "edgar_crwv_capex_2025_09",
+    "series": "coreweave|capex|USD|",
+    "period": "2025-09",
+    "from": 2389239000,
+    "to": 2389000000
+   },
+   {
+    "id": "edgar_crwv_capex_2025_12",
+    "series": "coreweave|capex|USD|",
+    "period": "2025-12",
+    "from": 4059761000,
+    "to": 4060000000
+   },
+   {
+    "id": "edgar_crwv_cost_of_revenue_2025_09",
+    "series": "coreweave|cost_of_revenue|USD|",
+    "period": "2025-09",
+    "from": 368824000,
+    "to": 369000000
+   },
+   {
+    "id": "edgar_crwv_cost_of_revenue_2025_12",
+    "series": "coreweave|cost_of_revenue|USD|",
+    "period": "2025-12",
+    "from": 509115000,
+    "to": 509000000
+   },
+   {
+    "id": "edgar_crwv_revenue_2025_09",
+    "series": "coreweave|revenue|USD|",
+    "period": "2025-09",
+    "from": 1364676000,
+    "to": 1365000000
+   },
+   {
+    "id": "edgar_crwv_revenue_2025_12",
+    "series": "coreweave|revenue|USD|",
+    "period": "2025-12",
+    "from": 1571904000,
+    "to": 1572000000
+   },
+   {
+    "id": "epoch_releases_closed_2026",
+    "series": "frontier_models|large_models_released||access=closed",
+    "period": "2026",
+    "from": 15,
+    "to": 16
+   },
+   {
+    "id": "epoch_releases_open_weights_2026",
+    "series": "frontier_models|large_models_released||access=open_weights",
+    "period": "2026",
+    "from": 22,
+    "to": 27
+   }
+  ],
+  "anomalies": [
+   {
+    "id": "edgar_amd_long_term_debt_2026_09",
+    "series": "amd|long_term_debt|USD|",
+    "period": "2026-09",
+    "previous": 2351000000,
+    "next": 7079000000,
+    "change": 2.011059123777116,
+    "reason": "[edgar] +201.1% vs 2026-06 (limit ±50%)"
+   },
+   {
+    "id": "or_meta_input_20261211",
+    "series": "meta|llm_api_price_median|USD|direction=input,platform=openrouter",
+    "period": "2026-12-11",
+    "previous": 0.1,
+    "next": 0.18,
+    "change": 0.7999999999999998,
+    "reason": "[openrouter] +80.0% vs 2026-11-04 (limit ±50%)"
+   },
+   {
+    "id": "or_mistral_input_20261211",
+    "series": "mistral|llm_api_price_median|USD|direction=input,platform=openrouter",
+    "period": "2026-12-11",
+    "previous": 0.351,
+    "next": 0.15,
+    "change": -0.5726495726495726,
+    "reason": "[openrouter] -57.3% vs 2026-11-04 (limit ±50%)"
+   },
+   {
+    "id": "or_moonshot_output_20261211",
+    "series": "moonshot|llm_api_price_median|USD|direction=output,platform=openrouter",
+    "period": "2026-12-11",
+    "previous": 3.41,
+    "next": 5.583,
+    "change": 0.6372434017595308,
+    "reason": "[openrouter] +63.7% vs 2026-11-04 (limit ±50%)"
+   },
+   {
+    "id": "or_openai_output_20261211",
+    "series": "openai|llm_api_price_median|USD|direction=output,platform=openrouter",
+    "period": "2026-12-11",
+    "previous": 6,
+    "next": 10,
+    "change": 0.6666666666666666,
+    "reason": "[openrouter] +66.7% vs 2026-11-04 (limit ±50%)"
+   },
+   {
+    "id": "epoch_releases_closed_2026",
+    "series": "frontier_models|large_models_released||access=closed",
+    "period": "2026",
+    "previous": 15,
+    "next": 16,
+    "change": 0.06666666666666667,
+    "reason": "[epoch] revised by +6.7%"
+   },
+   {
+    "id": "epoch_releases_open_weights_2026",
+    "series": "frontier_models|large_models_released||access=open_weights",
+    "period": "2026",
+    "previous": 22,
+    "next": 27,
+    "change": 0.22727272727272727,
+    "reason": "[epoch] revised by +22.7%"
+   },
+   {
+    "id": "vast_h200_20261211",
+    "series": "h200|gpu_rental_price|USD|contract=marketplace,provider=vast_ai",
+    "period": "2026-12-11",
+    "previous": 2.83,
+    "next": 4.74,
+    "change": 0.6749116607773852,
+    "reason": "[gpu] +67.5% vs 2026-11-04 (limit ±50%)"
+   }
+  ]
+ },
+ {
   "at": "2026-11-04T10:57:23.463Z",
   "kind": "ingest",
   "title": "Data update: openrouter +23, eia +6 (8 revised), epoch +1, gpu +4",
