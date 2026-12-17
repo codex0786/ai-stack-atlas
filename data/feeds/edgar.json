@@ -1,6 +1,6 @@
 {
  "feed": "edgar",
- "updated": "2026-11-03T07:23:57.708Z",
+ "updated": "2026-12-17T09:51:56.342Z",
  "sources": [
   {
    "id": "atlas_edgar_sum",
@@ -9,7 +9,7 @@
    "url": "https://www.sec.gov/edgar/search/",
    "tier": 1,
    "kind": "filing",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -21,7 +21,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-05-04",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -33,7 +33,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-08-03",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -45,7 +45,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-11-02",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -57,7 +57,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-02-27",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -69,7 +69,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-05-03",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -81,7 +81,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-08-02",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -93,7 +93,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-11-01",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -105,7 +105,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-01-31",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -117,7 +117,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-05-01",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -129,7 +129,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-07-31",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -141,7 +141,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-10-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -153,7 +153,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-02-05",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -165,7 +165,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-05-07",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -177,7 +177,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-08-06",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -189,7 +189,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-11-05",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -201,7 +201,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-02-04",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -213,7 +213,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-05-06",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -225,7 +225,19 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-08-05",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
+   "verified": true,
+   "automated": true
+  },
+  {
+   "id": "edgar_amd_000000248826000191",
+   "title": "ADVANCED MICRO DEVICES INC 10-Q (filed 2026-11-04)",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/",
+   "tier": 1,
+   "kind": "filing",
+   "published": "2026-11-04",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -237,7 +249,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-04-29",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -249,7 +261,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-07-29",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -261,7 +273,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-10-28",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -273,7 +285,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-02-03",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -285,7 +297,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-04-28",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -297,7 +309,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-08-04",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -309,7 +321,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-10-27",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -321,7 +333,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-02-02",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -333,7 +345,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-05-01",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -345,7 +357,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-08-02",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -357,7 +369,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-11-01",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -369,7 +381,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-02-07",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -381,7 +393,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-05-02",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -393,7 +405,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-08-01",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -405,7 +417,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-10-31",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -417,7 +429,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-02-06",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -429,7 +441,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-04-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -441,7 +453,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-07-31",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -453,7 +465,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-10-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -465,7 +477,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-03-10",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -477,7 +489,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-06-09",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -489,7 +501,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-09-08",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -501,7 +513,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-12-16",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -513,7 +525,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-03-08",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -525,7 +537,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-06-07",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -537,7 +549,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-09-06",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -549,7 +561,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-12-14",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -561,7 +573,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-03-14",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -573,7 +585,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-06-13",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -585,7 +597,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-09-11",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -597,7 +609,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-12-20",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -609,7 +621,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-03-12",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -621,7 +633,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-06-11",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -633,7 +645,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-09-10",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -645,7 +657,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-12-18",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -657,7 +669,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-03-11",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -669,7 +681,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-06-09",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -681,7 +693,19 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-09-10",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
+   "verified": true,
+   "automated": true
+  },
+  {
+   "id": "edgar_avgo_000173016826000094",
+   "title": "Broadcom Inc. 10-K (filed 2026-12-16)",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/",
+   "tier": 1,
+   "kind": "filing",
+   "published": "2026-12-16",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -693,7 +717,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-05-15",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -705,7 +729,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-08-13",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -717,7 +741,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-11-13",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -729,7 +753,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-03-02",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -741,7 +765,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-05-08",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -753,7 +777,19 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-08-12",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
+   "verified": true,
+   "automated": true
+  },
+  {
+   "id": "edgar_crwv_000176962826000465",
+   "title": "CoreWeave, Inc. 10-Q (filed 2026-11-12)",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001769628/000176962826000465/",
+   "tier": 1,
+   "kind": "filing",
+   "published": "2026-11-12",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -765,7 +801,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-04-27",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -777,7 +813,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-07-27",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -789,7 +825,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-10-26",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -801,7 +837,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-02-03",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -813,7 +849,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-04-26",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -825,7 +861,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-07-26",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -837,7 +873,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-10-25",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -849,7 +885,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-01-31",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -861,7 +897,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-04-26",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -873,7 +909,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-07-24",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -885,7 +921,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-10-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -897,7 +933,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-02-05",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -909,7 +945,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-04-25",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -921,7 +957,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-07-24",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -933,7 +969,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-10-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -945,7 +981,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-02-05",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -957,7 +993,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-04-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -969,7 +1005,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-07-23",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -981,7 +1017,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-10-29",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -993,7 +1029,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-06-15",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1005,7 +1041,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-06-24",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1017,7 +1053,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-07-01",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1029,7 +1065,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-06-17",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1041,7 +1077,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-04-28",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1053,7 +1089,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-07-28",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1065,7 +1101,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-10-27",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1077,7 +1113,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-02-02",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1089,7 +1125,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-04-27",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1101,7 +1137,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-07-27",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1113,7 +1149,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-10-26",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1125,7 +1161,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-02-02",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1137,7 +1173,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-04-25",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1149,7 +1185,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-08-01",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1161,7 +1197,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-10-31",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1173,7 +1209,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-01-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1185,7 +1221,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-05-01",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1197,7 +1233,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-07-31",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1209,7 +1245,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-10-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1221,7 +1257,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-01-29",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1233,7 +1269,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-04-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1245,7 +1281,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-07-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1257,7 +1293,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-10-22",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1269,7 +1305,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-04-25",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1281,7 +1317,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-07-27",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1293,7 +1329,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-10-24",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1305,7 +1341,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-01-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1317,7 +1353,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-04-25",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1329,7 +1365,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-07-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1341,7 +1377,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-10-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1353,7 +1389,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-01-29",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1365,7 +1401,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-04-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1377,7 +1413,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-07-30",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1389,7 +1425,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-10-29",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1401,7 +1437,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-01-28",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1413,7 +1449,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-04-29",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1425,7 +1461,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-07-29",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1437,7 +1473,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-10-28",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1449,7 +1485,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-04-26",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1461,7 +1497,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-07-28",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1473,7 +1509,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-10-25",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1485,7 +1521,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-01-24",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1497,7 +1533,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-03-18",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1509,7 +1545,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-05-27",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1521,7 +1557,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-08-31",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1533,7 +1569,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-11-18",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1545,7 +1581,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-02-24",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1557,7 +1593,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-05-26",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1569,7 +1605,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-08-28",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1581,7 +1617,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-11-21",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1593,7 +1629,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-02-21",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1605,7 +1641,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-05-29",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1617,7 +1653,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-08-28",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1629,7 +1665,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-11-20",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1641,7 +1677,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-02-26",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1653,7 +1689,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-05-28",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1665,7 +1701,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-08-27",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1677,7 +1713,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-11-19",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1689,7 +1725,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-02-25",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1701,7 +1737,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-05-20",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1713,235 +1749,259 @@
    "tier": 1,
    "kind": "filing",
    "published": "2026-08-26",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
+   "verified": true,
+   "automated": true
+  },
+  {
+   "id": "edgar_nvda_000104581026000101",
+   "title": "NVIDIA CORP 10-Q (filed 2026-12-09)",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+   "tier": 1,
+   "kind": "filing",
+   "published": "2026-12-09",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000095017023028914",
-   "title": "ORACLE CORP 10-K (filed 2023-06-20)",
+   "title": "Oracle Corporation 10-K (filed 2023-06-20)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023028914/",
    "tier": 1,
    "kind": "filing",
    "published": "2023-06-20",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000095017023047713",
-   "title": "ORACLE CORP 10-Q (filed 2023-09-12)",
+   "title": "Oracle Corporation 10-Q (filed 2023-09-12)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023047713/",
    "tier": 1,
    "kind": "filing",
    "published": "2023-09-12",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000095017023069682",
-   "title": "ORACLE CORP 10-Q (filed 2023-12-12)",
+   "title": "Oracle Corporation 10-Q (filed 2023-12-12)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023069682/",
    "tier": 1,
    "kind": "filing",
    "published": "2023-12-12",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000095017024029904",
-   "title": "ORACLE CORP 10-Q (filed 2024-03-12)",
+   "title": "Oracle Corporation 10-Q (filed 2024-03-12)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024029904/",
    "tier": 1,
    "kind": "filing",
    "published": "2024-03-12",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000095017024075605",
-   "title": "ORACLE CORP 10-K (filed 2024-06-20)",
+   "title": "Oracle Corporation 10-K (filed 2024-06-20)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024075605/",
    "tier": 1,
    "kind": "filing",
    "published": "2024-06-20",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000095017024104905",
-   "title": "ORACLE CORP 10-Q (filed 2024-09-10)",
+   "title": "Oracle Corporation 10-Q (filed 2024-09-10)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024104905/",
    "tier": 1,
    "kind": "filing",
    "published": "2024-09-10",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000095017024134973",
-   "title": "ORACLE CORP 10-Q (filed 2024-12-10)",
+   "title": "Oracle Corporation 10-Q (filed 2024-12-10)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024134973/",
    "tier": 1,
    "kind": "filing",
    "published": "2024-12-10",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000095017025037143",
-   "title": "ORACLE CORP 10-Q (filed 2025-03-11)",
+   "title": "Oracle Corporation 10-Q (filed 2025-03-11)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025037143/",
    "tier": 1,
    "kind": "filing",
    "published": "2025-03-11",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000095017025087926",
-   "title": "ORACLE CORP 10-K (filed 2025-06-18)",
+   "title": "Oracle Corporation 10-K (filed 2025-06-18)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/",
    "tier": 1,
    "kind": "filing",
    "published": "2025-06-18",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000119312525200095",
-   "title": "ORACLE CORP 10-Q (filed 2025-09-10)",
+   "title": "Oracle Corporation 10-Q (filed 2025-09-10)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525200095/",
    "tier": 1,
    "kind": "filing",
    "published": "2025-09-10",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000119312525315925",
-   "title": "ORACLE CORP 10-Q (filed 2025-12-11)",
+   "title": "Oracle Corporation 10-Q (filed 2025-12-11)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525315925/",
    "tier": 1,
    "kind": "filing",
    "published": "2025-12-11",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000119312526101045",
-   "title": "ORACLE CORP 10-Q (filed 2026-03-11)",
+   "title": "Oracle Corporation 10-Q (filed 2026-03-11)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/",
    "tier": 1,
    "kind": "filing",
    "published": "2026-03-11",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000119312526277521",
-   "title": "ORACLE CORP 10-K (filed 2026-06-22)",
+   "title": "Oracle Corporation 10-K (filed 2026-06-22)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/",
    "tier": 1,
    "kind": "filing",
    "published": "2026-06-22",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000119312526389274",
-   "title": "ORACLE CORP 10-Q (filed 2026-09-11)",
+   "title": "Oracle Corporation 10-Q (filed 2026-09-11)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/",
    "tier": 1,
    "kind": "filing",
    "published": "2026-09-11",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
+   "verified": true,
+   "automated": true
+  },
+  {
+   "id": "edgar_orcl_000119312526497485",
+   "title": "Oracle Corporation 10-Q (filed 2026-12-15)",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/",
+   "tier": 1,
+   "kind": "filing",
+   "published": "2026-12-15",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000156459022009859",
-   "title": "ORACLE CORP 10-Q (filed 2022-03-11)",
+   "title": "Oracle Corporation 10-Q (filed 2022-03-11)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022009859/",
    "tier": 1,
    "kind": "filing",
    "published": "2022-03-11",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000156459022023675",
-   "title": "ORACLE CORP 10-K (filed 2022-06-21)",
+   "title": "Oracle Corporation 10-K (filed 2022-06-21)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022023675/",
    "tier": 1,
    "kind": "filing",
    "published": "2022-06-21",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000156459022031545",
-   "title": "ORACLE CORP 10-Q (filed 2022-09-13)",
+   "title": "Oracle Corporation 10-Q (filed 2022-09-13)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022031545/",
    "tier": 1,
    "kind": "filing",
    "published": "2022-09-13",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000156459022039278",
-   "title": "ORACLE CORP 10-Q (filed 2022-12-13)",
+   "title": "Oracle Corporation 10-Q (filed 2022-12-13)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022039278/",
    "tier": 1,
    "kind": "filing",
    "published": "2022-12-13",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
   {
    "id": "edgar_orcl_000156459023003413",
-   "title": "ORACLE CORP 10-Q (filed 2023-03-10)",
+   "title": "Oracle Corporation 10-Q (filed 2023-03-10)",
    "publisher": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459023003413/",
    "tier": 1,
    "kind": "filing",
    "published": "2023-03-10",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1953,7 +2013,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2023-05-24",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1965,7 +2025,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2024-05-22",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1977,7 +2037,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2025-05-22",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   },
@@ -1989,7 +2049,7 @@
    "tier": 1,
    "kind": "filing",
    "published": "2022-06-09",
-   "accessed": "2026-11-03",
+   "accessed": "2026-12-17",
    "verified": true,
    "automated": true
   }
@@ -2284,6 +2344,22 @@
    "note": "Quarter ending 2026-06-27 (year-to-date minus prior year-to-date)."
   },
   {
+   "id": "edgar_amd_capex_2026_09",
+   "entity_id": "amd",
+   "metric_id": "capex",
+   "value": 648000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-09",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "edgar_amd_000000248826000191",
+   "published": "2026-11-04",
+   "confidence": 0.9,
+   "note": "Quarter ending 2026-09-26 (year-to-date minus prior year-to-date)."
+  },
+  {
    "id": "edgar_amd_contract_backlog_2022_03",
    "entity_id": "amd",
    "metric_id": "contract_backlog",
@@ -2570,6 +2646,22 @@
    "published": "2026-08-05",
    "confidence": 0.95,
    "note": "Balance at 2026-06-27."
+  },
+  {
+   "id": "edgar_amd_contract_backlog_2026_09",
+   "entity_id": "amd",
+   "metric_id": "contract_backlog",
+   "value": 246000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-09",
+   "period_type": "point",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_amd_000000248826000191",
+   "published": "2026-11-04",
+   "confidence": 0.95,
+   "note": "Balance at 2026-09-26."
   },
   {
    "id": "edgar_amd_cost_of_revenue_2022_03",
@@ -2860,6 +2952,22 @@
    "note": "Quarter ending 2026-06-27."
   },
   {
+   "id": "edgar_amd_cost_of_revenue_2026_09",
+   "entity_id": "amd",
+   "metric_id": "cost_of_revenue",
+   "value": 6167000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-09",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_amd_000000248826000191",
+   "published": "2026-11-04",
+   "confidence": 0.95,
+   "note": "Quarter ending 2026-09-26."
+  },
+  {
    "id": "edgar_amd_long_term_debt_2022_03",
    "entity_id": "amd",
    "metric_id": "long_term_debt",
@@ -3148,6 +3256,22 @@
    "note": "Balance at 2026-06-27."
   },
   {
+   "id": "edgar_amd_long_term_debt_2026_09",
+   "entity_id": "amd",
+   "metric_id": "long_term_debt",
+   "value": 7079000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-09",
+   "period_type": "point",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_amd_000000248826000191",
+   "published": "2026-11-04",
+   "confidence": 0.95,
+   "note": "Balance at 2026-09-26."
+  },
+  {
    "id": "edgar_amd_revenue_2022_03",
    "entity_id": "amd",
    "metric_id": "revenue",
@@ -3434,6 +3558,22 @@
    "published": "2026-08-05",
    "confidence": 0.95,
    "note": "Quarter ending 2026-06-27."
+  },
+  {
+   "id": "edgar_amd_revenue_2026_09",
+   "entity_id": "amd",
+   "metric_id": "revenue",
+   "value": 13377000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-09",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_amd_000000248826000191",
+   "published": "2026-11-04",
+   "confidence": 0.95,
+   "note": "Quarter ending 2026-09-26."
   },
   {
    "id": "edgar_amzn_capex_2022_03",
@@ -4956,6 +5096,22 @@
    "note": "Quarter ending 2026-08-02 (year-to-date minus prior year-to-date)."
   },
   {
+   "id": "edgar_avgo_capex_2026_11",
+   "entity_id": "broadcom",
+   "metric_id": "capex",
+   "value": 945000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-11",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "edgar_avgo_000173016826000094",
+   "published": "2026-12-16",
+   "confidence": 0.9,
+   "note": "Quarter ending 2026-11-01 (year-to-date minus prior year-to-date)."
+  },
+  {
    "id": "edgar_avgo_contract_backlog_2022_01",
    "entity_id": "broadcom",
    "metric_id": "contract_backlog",
@@ -5258,6 +5414,22 @@
    "published": "2026-09-10",
    "confidence": 0.95,
    "note": "Balance at 2026-08-02."
+  },
+  {
+   "id": "edgar_avgo_contract_backlog_2026_11",
+   "entity_id": "broadcom",
+   "metric_id": "contract_backlog",
+   "value": 186000000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-11",
+   "period_type": "point",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_avgo_000173016826000094",
+   "published": "2026-12-16",
+   "confidence": 0.95,
+   "note": "Balance at 2026-11-01."
   },
   {
    "id": "edgar_avgo_cost_of_revenue_2022_01",
@@ -5564,6 +5736,22 @@
    "note": "Quarter ending 2026-08-02."
   },
   {
+   "id": "edgar_avgo_cost_of_revenue_2026_11",
+   "entity_id": "broadcom",
+   "metric_id": "cost_of_revenue",
+   "value": 11457000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-11",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "edgar_avgo_000173016826000094",
+   "published": "2026-12-16",
+   "confidence": 0.9,
+   "note": "Quarter ending 2026-11-01 (year-to-date minus prior year-to-date)."
+  },
+  {
    "id": "edgar_avgo_long_term_debt_2022_01",
    "entity_id": "broadcom",
    "metric_id": "long_term_debt",
@@ -5868,6 +6056,22 @@
    "note": "Balance at 2026-08-02."
   },
   {
+   "id": "edgar_avgo_long_term_debt_2026_11",
+   "entity_id": "broadcom",
+   "metric_id": "long_term_debt",
+   "value": 57223000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-11",
+   "period_type": "point",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_avgo_000173016826000094",
+   "published": "2026-12-16",
+   "confidence": 0.95,
+   "note": "Balance at 2026-11-01."
+  },
+  {
    "id": "edgar_avgo_revenue_2022_01",
    "entity_id": "broadcom",
    "metric_id": "revenue",
@@ -6170,6 +6374,22 @@
    "published": "2026-09-10",
    "confidence": 0.95,
    "note": "Quarter ending 2026-08-02."
+  },
+  {
+   "id": "edgar_avgo_revenue_2026_11",
+   "entity_id": "broadcom",
+   "metric_id": "revenue",
+   "value": 35442000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-11",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "edgar_avgo_000173016826000094",
+   "published": "2026-12-16",
+   "confidence": 0.9,
+   "note": "Quarter ending 2026-11-01 (year-to-date minus prior year-to-date)."
   },
   {
    "id": "edgar_big4_capex_2022_q1",
@@ -6575,15 +6795,15 @@
    "id": "edgar_crwv_capex_2025_09",
    "entity_id": "coreweave",
    "metric_id": "capex",
-   "value": 2389239000,
+   "value": 2389000000,
    "currency": "USD",
    "dims": {},
    "period": "2025-09",
    "period_type": "quarterly",
    "status": "actual",
    "method": "derived",
-   "source_id": "edgar_crwv_000176962825000062",
-   "published": "2025-11-13",
+   "source_id": "edgar_crwv_000176962826000465",
+   "published": "2026-11-12",
    "confidence": 0.9,
    "note": "Quarter ending 2025-09-30 (year-to-date minus prior year-to-date); restated."
   },
@@ -6591,7 +6811,7 @@
    "id": "edgar_crwv_capex_2025_12",
    "entity_id": "coreweave",
    "metric_id": "capex",
-   "value": 4059761000,
+   "value": 4060000000,
    "currency": "USD",
    "dims": {},
    "period": "2025-12",
@@ -6601,7 +6821,7 @@
    "source_id": "edgar_crwv_000176962826000104",
    "published": "2026-03-02",
    "confidence": 0.9,
-   "note": "Quarter ending 2025-12-31 (year-to-date minus prior year-to-date)."
+   "note": "Quarter ending 2025-12-31 (year-to-date minus prior year-to-date); restated."
   },
   {
    "id": "edgar_crwv_capex_2026_03",
@@ -6634,6 +6854,22 @@
    "published": "2026-08-12",
    "confidence": 0.9,
    "note": "Quarter ending 2026-06-30 (year-to-date minus prior year-to-date)."
+  },
+  {
+   "id": "edgar_crwv_capex_2026_09",
+   "entity_id": "coreweave",
+   "metric_id": "capex",
+   "value": 9441000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-09",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "edgar_crwv_000176962826000465",
+   "published": "2026-11-12",
+   "confidence": 0.9,
+   "note": "Quarter ending 2026-09-30 (year-to-date minus prior year-to-date)."
   },
   {
    "id": "edgar_crwv_contract_backlog_2025_03",
@@ -6730,6 +6966,22 @@
    "published": "2026-08-12",
    "confidence": 0.95,
    "note": "Balance at 2026-06-30."
+  },
+  {
+   "id": "edgar_crwv_contract_backlog_2026_09",
+   "entity_id": "coreweave",
+   "metric_id": "contract_backlog",
+   "value": 132300000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-09",
+   "period_type": "point",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_crwv_000176962826000465",
+   "published": "2026-11-12",
+   "confidence": 0.95,
+   "note": "Balance at 2026-09-30."
   },
   {
    "id": "edgar_crwv_cost_of_revenue_2024_03",
@@ -6831,23 +7083,23 @@
    "id": "edgar_crwv_cost_of_revenue_2025_09",
    "entity_id": "coreweave",
    "metric_id": "cost_of_revenue",
-   "value": 368824000,
+   "value": 369000000,
    "currency": "USD",
    "dims": {},
    "period": "2025-09",
    "period_type": "quarterly",
    "status": "actual",
    "method": "reported",
-   "source_id": "edgar_crwv_000176962825000062",
-   "published": "2025-11-13",
+   "source_id": "edgar_crwv_000176962826000465",
+   "published": "2026-11-12",
    "confidence": 0.95,
-   "note": "Quarter ending 2025-09-30."
+   "note": "Quarter ending 2025-09-30; restated."
   },
   {
    "id": "edgar_crwv_cost_of_revenue_2025_12",
    "entity_id": "coreweave",
    "metric_id": "cost_of_revenue",
-   "value": 509115000,
+   "value": 509000000,
    "currency": "USD",
    "dims": {},
    "period": "2025-12",
@@ -6857,7 +7109,7 @@
    "source_id": "edgar_crwv_000176962826000104",
    "published": "2026-03-02",
    "confidence": 0.9,
-   "note": "Quarter ending 2025-12-31 (year-to-date minus prior year-to-date)."
+   "note": "Quarter ending 2025-12-31 (year-to-date minus prior year-to-date); restated."
   },
   {
    "id": "edgar_crwv_cost_of_revenue_2026_03",
@@ -6890,6 +7142,22 @@
    "published": "2026-08-12",
    "confidence": 0.95,
    "note": "Quarter ending 2026-06-30."
+  },
+  {
+   "id": "edgar_crwv_cost_of_revenue_2026_09",
+   "entity_id": "coreweave",
+   "metric_id": "cost_of_revenue",
+   "value": 1183000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-09",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_crwv_000176962826000465",
+   "published": "2026-11-12",
+   "confidence": 0.95,
+   "note": "Quarter ending 2026-09-30."
   },
   {
    "id": "edgar_crwv_long_term_debt_2024_12",
@@ -7087,23 +7355,23 @@
    "id": "edgar_crwv_revenue_2025_09",
    "entity_id": "coreweave",
    "metric_id": "revenue",
-   "value": 1364676000,
+   "value": 1365000000,
    "currency": "USD",
    "dims": {},
    "period": "2025-09",
    "period_type": "quarterly",
    "status": "actual",
    "method": "reported",
-   "source_id": "edgar_crwv_000176962825000062",
-   "published": "2025-11-13",
+   "source_id": "edgar_crwv_000176962826000465",
+   "published": "2026-11-12",
    "confidence": 0.95,
-   "note": "Quarter ending 2025-09-30."
+   "note": "Quarter ending 2025-09-30; restated."
   },
   {
    "id": "edgar_crwv_revenue_2025_12",
    "entity_id": "coreweave",
    "metric_id": "revenue",
-   "value": 1571904000,
+   "value": 1572000000,
    "currency": "USD",
    "dims": {},
    "period": "2025-12",
@@ -7113,7 +7381,7 @@
    "source_id": "edgar_crwv_000176962826000104",
    "published": "2026-03-02",
    "confidence": 0.9,
-   "note": "Quarter ending 2025-12-31 (year-to-date minus prior year-to-date)."
+   "note": "Quarter ending 2025-12-31 (year-to-date minus prior year-to-date); restated."
   },
   {
    "id": "edgar_crwv_revenue_2026_03",
@@ -7146,6 +7414,22 @@
    "published": "2026-08-12",
    "confidence": 0.95,
    "note": "Quarter ending 2026-06-30."
+  },
+  {
+   "id": "edgar_crwv_revenue_2026_09",
+   "entity_id": "coreweave",
+   "metric_id": "revenue",
+   "value": 3661000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-09",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_crwv_000176962826000465",
+   "published": "2026-11-12",
+   "confidence": 0.95,
+   "note": "Quarter ending 2026-09-30."
   },
   {
    "id": "edgar_googl_capex_2022_03",
@@ -11676,6 +11960,22 @@
    "note": "Quarter ending 2026-07-26 (year-to-date minus prior year-to-date)."
   },
   {
+   "id": "edgar_nvda_capex_2026_10",
+   "entity_id": "nvidia",
+   "metric_id": "capex",
+   "value": 4422000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-10",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "edgar_nvda_000104581026000101",
+   "published": "2026-12-09",
+   "confidence": 0.9,
+   "note": "Quarter ending 2026-10-25 (year-to-date minus prior year-to-date)."
+  },
+  {
    "id": "edgar_nvda_contract_backlog_2022_01",
    "entity_id": "nvidia",
    "metric_id": "contract_backlog",
@@ -11980,6 +12280,22 @@
    "note": "Balance at 2026-07-26."
   },
   {
+   "id": "edgar_nvda_contract_backlog_2026_10",
+   "entity_id": "nvidia",
+   "metric_id": "contract_backlog",
+   "value": 3900000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-10",
+   "period_type": "point",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_nvda_000104581026000101",
+   "published": "2026-12-09",
+   "confidence": 0.95,
+   "note": "Balance at 2026-10-25."
+  },
+  {
    "id": "edgar_nvda_cost_of_revenue_2022_05",
    "entity_id": "nvidia",
    "metric_id": "cost_of_revenue",
@@ -12266,6 +12582,22 @@
    "published": "2026-08-26",
    "confidence": 0.95,
    "note": "Quarter ending 2026-07-26."
+  },
+  {
+   "id": "edgar_nvda_cost_of_revenue_2026_10",
+   "entity_id": "nvidia",
+   "metric_id": "cost_of_revenue",
+   "value": 29168000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-10",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_nvda_000104581026000101",
+   "published": "2026-12-09",
+   "confidence": 0.95,
+   "note": "Quarter ending 2026-10-25."
   },
   {
    "id": "edgar_nvda_long_term_debt_2022_01",
@@ -12572,6 +12904,22 @@
    "note": "Balance at 2026-07-26."
   },
   {
+   "id": "edgar_nvda_long_term_debt_2026_10",
+   "entity_id": "nvidia",
+   "metric_id": "long_term_debt",
+   "value": 32371000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-10",
+   "period_type": "point",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_nvda_000104581026000101",
+   "published": "2026-12-09",
+   "confidence": 0.95,
+   "note": "Balance at 2026-10-25."
+  },
+  {
    "id": "edgar_nvda_revenue_2022_05",
    "entity_id": "nvidia",
    "metric_id": "revenue",
@@ -12860,6 +13208,22 @@
    "note": "Quarter ending 2026-07-26."
   },
   {
+   "id": "edgar_nvda_revenue_2026_10",
+   "entity_id": "nvidia",
+   "metric_id": "revenue",
+   "value": 115844000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-10",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_nvda_000104581026000101",
+   "published": "2026-12-09",
+   "confidence": 0.95,
+   "note": "Quarter ending 2026-10-25."
+  },
+  {
    "id": "edgar_orcl_capex_2022_05",
    "entity_id": "oracle",
    "metric_id": "capex",
@@ -13146,6 +13510,22 @@
    "published": "2026-09-11",
    "confidence": 0.95,
    "note": "Quarter ending 2026-08-31."
+  },
+  {
+   "id": "edgar_orcl_capex_2026_11",
+   "entity_id": "oracle",
+   "metric_id": "capex",
+   "value": 30825000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-11",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "edgar_orcl_000119312526497485",
+   "published": "2026-12-15",
+   "confidence": 0.9,
+   "note": "Quarter ending 2026-11-30 (year-to-date minus prior year-to-date)."
   },
   {
    "id": "edgar_orcl_contract_backlog_2022_02",
@@ -13450,6 +13830,22 @@
    "published": "2026-09-11",
    "confidence": 0.95,
    "note": "Balance at 2026-08-31."
+  },
+  {
+   "id": "edgar_orcl_contract_backlog_2026_11",
+   "entity_id": "oracle",
+   "metric_id": "contract_backlog",
+   "value": 638000000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-11",
+   "period_type": "point",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_orcl_000119312526497485",
+   "published": "2026-12-15",
+   "confidence": 0.95,
+   "note": "Balance at 2026-11-30."
   },
   {
    "id": "edgar_orcl_long_term_debt_2023_05",
@@ -13818,6 +14214,22 @@
    "published": "2026-09-11",
    "confidence": 0.95,
    "note": "Quarter ending 2026-08-31."
+  },
+  {
+   "id": "edgar_orcl_revenue_2026_11",
+   "entity_id": "oracle",
+   "metric_id": "revenue",
+   "value": 22089000000,
+   "currency": "USD",
+   "dims": {},
+   "period": "2026-11",
+   "period_type": "quarterly",
+   "status": "actual",
+   "method": "reported",
+   "source_id": "edgar_orcl_000119312526497485",
+   "published": "2026-12-15",
+   "confidence": 0.95,
+   "note": "Quarter ending 2026-11-30."
   },
   {
    "id": "edgar_wit_revenue_2022_03",
