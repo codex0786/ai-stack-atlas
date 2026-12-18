@@ -1,1 +1,101 @@
-[]
+[
+ {
+  "id": "edgar_amd_long_term_debt_2026_09",
+  "series": "amd|long_term_debt|USD|",
+  "period": "2026-09",
+  "previous": 2351000000,
+  "next": 7079000000,
+  "change": 2.011059123777116,
+  "reason": "[edgar] +201.1% vs 2026-06 (limit ±50%)"
+ },
+ {
+  "id": "edgar_avgo_capex_2026_11",
+  "series": "broadcom|capex|USD|",
+  "period": "2026-11",
+  "previous": 532000000,
+  "next": 945000000,
+  "change": 0.7763157894736842,
+  "reason": "[edgar] +77.6% vs 2026-08 (limit ±75%)"
+ },
+ {
+  "id": "or_meta_input_20261218",
+  "series": "meta|llm_api_price_median|USD|direction=input,platform=openrouter",
+  "period": "2026-12-18",
+  "previous": 0.1,
+  "next": 0.18,
+  "change": 0.7999999999999998,
+  "reason": "[openrouter] +80.0% vs 2026-11-04 (limit ±50%)"
+ },
+ {
+  "id": "or_mistral_input_20261218",
+  "series": "mistral|llm_api_price_median|USD|direction=input,platform=openrouter",
+  "period": "2026-12-18",
+  "previous": 0.351,
+  "next": 0.15,
+  "change": -0.5726495726495726,
+  "reason": "[openrouter] -57.3% vs 2026-11-04 (limit ±50%)"
+ },
+ {
+  "id": "or_mistral_output_20261218",
+  "series": "mistral|llm_api_price_median|USD|direction=output,platform=openrouter",
+  "period": "2026-12-18",
+  "previous": 0.9,
+  "next": 0.3,
+  "change": -0.6666666666666667,
+  "reason": "[openrouter] -66.7% vs 2026-11-04 (limit ±50%)"
+ },
+ {
+  "id": "or_moonshot_output_20261218",
+  "series": "moonshot|llm_api_price_median|USD|direction=output,platform=openrouter",
+  "period": "2026-12-18",
+  "previous": 3.41,
+  "next": 5.583,
+  "change": 0.6372434017595308,
+  "reason": "[openrouter] +63.7% vs 2026-11-04 (limit ±50%)"
+ },
+ {
+  "id": "or_openai_output_20261218",
+  "series": "openai|llm_api_price_median|USD|direction=output,platform=openrouter",
+  "period": "2026-12-18",
+  "previous": 6,
+  "next": 10,
+  "change": 0.6666666666666666,
+  "reason": "[openrouter] +66.7% vs 2026-11-04 (limit ±50%)"
+ },
+ {
+  "id": "eia_pjm_yoy30_20261217",
+  "series": "pjm|electricity_load_growth||window=trailing_30d",
+  "period": "2026-12-17",
+  "previous": 0.0337,
+  "next": -0.0703,
+  "change": -0.10400000000000001,
+  "reason": "[eia] moved -10.4 pp vs 2026-11-03 (limit 8 pp)"
+ },
+ {
+  "id": "epoch_releases_closed_2026",
+  "series": "frontier_models|large_models_released||access=closed",
+  "period": "2026",
+  "previous": 15,
+  "next": 16,
+  "change": 0.06666666666666667,
+  "reason": "[epoch] revised by +6.7%"
+ },
+ {
+  "id": "epoch_releases_open_weights_2026",
+  "series": "frontier_models|large_models_released||access=open_weights",
+  "period": "2026",
+  "previous": 22,
+  "next": 29,
+  "change": 0.3181818181818182,
+  "reason": "[epoch] revised by +31.8%"
+ },
+ {
+  "id": "vast_h200_20261218",
+  "series": "h200|gpu_rental_price|USD|contract=marketplace,provider=vast_ai",
+  "period": "2026-12-18",
+  "previous": 2.83,
+  "next": 4.61,
+  "change": 0.6289752650176679,
+  "reason": "[gpu] +62.9% vs 2026-11-04 (limit ±50%)"
+ }
+]
