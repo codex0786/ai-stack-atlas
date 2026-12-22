@@ -1,6 +1,6 @@
 {
  "feed": "gpu",
- "updated": "2026-11-04T10:57:23.463Z",
+ "updated": "2026-12-22T10:15:14.389Z",
  "sources": [
   {
    "id": "vast_ai_marketplace",
@@ -9,7 +9,7 @@
    "url": "https://vast.ai/pricing",
    "tier": 1,
    "kind": "company",
-   "accessed": "2026-11-04",
+   "accessed": "2026-12-22",
    "verified": true,
    "automated": true,
    "note": "Read daily from the public offer-search API; total hourly price ÷ GPUs per offer."
@@ -59,6 +59,27 @@
    "note": "Median of 45 live offers; range is 10th–90th percentile."
   },
   {
+   "id": "vast_a100_20261222",
+   "entity_id": "a100",
+   "metric_id": "gpu_rental_price",
+   "value": 0.79,
+   "low": 0.53,
+   "high": 1.18,
+   "currency": "USD",
+   "dims": {
+    "provider": "vast_ai",
+    "contract": "marketplace"
+   },
+   "period": "2026-12-22",
+   "period_type": "point",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "vast_ai_marketplace",
+   "published": "2026-12-22",
+   "confidence": 0.75,
+   "note": "Median of 59 live offers; range is 10th–90th percentile."
+  },
+  {
    "id": "vast_b200_20261103",
    "entity_id": "b200",
    "metric_id": "gpu_rental_price",
@@ -99,6 +120,27 @@
    "published": "2026-11-04",
    "confidence": 0.75,
    "note": "Median of 7 live offers; range is 10th–90th percentile."
+  },
+  {
+   "id": "vast_b200_20261222",
+   "entity_id": "b200",
+   "metric_id": "gpu_rental_price",
+   "value": 7.5,
+   "low": 7.2,
+   "high": 7.82,
+   "currency": "USD",
+   "dims": {
+    "provider": "vast_ai",
+    "contract": "marketplace"
+   },
+   "period": "2026-12-22",
+   "period_type": "point",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "vast_ai_marketplace",
+   "published": "2026-12-22",
+   "confidence": 0.75,
+   "note": "Median of 26 live offers; range is 10th–90th percentile."
   },
   {
    "id": "vast_h100_20261103",
@@ -143,6 +185,27 @@
    "note": "Median of 23 live offers; range is 10th–90th percentile."
   },
   {
+   "id": "vast_h100_20261222",
+   "entity_id": "h100",
+   "metric_id": "gpu_rental_price",
+   "value": 2,
+   "low": 1.73,
+   "high": 3.47,
+   "currency": "USD",
+   "dims": {
+    "provider": "vast_ai",
+    "contract": "marketplace"
+   },
+   "period": "2026-12-22",
+   "period_type": "point",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "vast_ai_marketplace",
+   "published": "2026-12-22",
+   "confidence": 0.75,
+   "note": "Median of 12 live offers; range is 10th–90th percentile."
+  },
+  {
    "id": "vast_h200_20261103",
    "entity_id": "h200",
    "metric_id": "gpu_rental_price",
@@ -183,6 +246,27 @@
    "published": "2026-11-04",
    "confidence": 0.75,
    "note": "Median of 16 live offers; range is 10th–90th percentile."
+  },
+  {
+   "id": "vast_h200_20261222",
+   "entity_id": "h200",
+   "metric_id": "gpu_rental_price",
+   "value": 4.21,
+   "low": 3.15,
+   "high": 4.55,
+   "currency": "USD",
+   "dims": {
+    "provider": "vast_ai",
+    "contract": "marketplace"
+   },
+   "period": "2026-12-22",
+   "period_type": "point",
+   "status": "actual",
+   "method": "derived",
+   "source_id": "vast_ai_marketplace",
+   "published": "2026-12-22",
+   "confidence": 0.75,
+   "note": "Median of 10 live offers; range is 10th–90th percentile."
   }
  ]
 }
