@@ -40,7 +40,7 @@
  },
  {
   "made": "2026-11-03",
-  "status": "pending",
+  "status": "hit",
   "unit": "INR per USD",
   "kind": "price",
   "id": "fx_usdinr_20261203",
@@ -54,7 +54,11 @@
   "method": "Random walk, volatility from 279 daily changes",
   "mean": 94.91,
   "lo": 92.14018014170169,
-  "hi": 97.76308322977884
+  "hi": 97.76308322977884,
+  "actual": 92.97,
+  "actualObservation": "fx_usdinr_20261203",
+  "resolved": "2026-12-28",
+  "error": 0.02086694632677205
  },
  {
   "made": "2026-11-03",
@@ -98,5 +102,66 @@
   "mean": 2.4,
   "lo": 2.004246171873682,
   "hi": 2.873898466581691
+ },
+ {
+  "made": "2026-12-28",
+  "status": "pending",
+  "unit": "INR per USD",
+  "kind": "price",
+  "id": "fx_usdinr_20270127",
+  "label": "Rupees per US dollar, 2027-01-27",
+  "target": {
+   "entity_id": "india",
+   "metric_id": "fx_rate",
+   "dims": {},
+   "period": "2027-01-27"
+  },
+  "method": "Random walk, volatility from 317 daily changes",
+  "mean": 92.89,
+  "lo": 90.17863960213258,
+  "hi": 95.68288164546617
+ },
+ {
+  "made": "2026-12-28",
+  "status": "pending",
+  "unit": "per million tokens",
+  "kind": "price",
+  "id": "or_median_output_20270127",
+  "label": "OpenRouter median output price, 2027-01-27",
+  "target": {
+   "entity_id": "openrouter",
+   "metric_id": "llm_api_price_median",
+   "dims": {
+    "direction": "output"
+   },
+   "currency": "USD",
+   "period": "2027-01-27"
+  },
+  "method": "Random walk, volatility from a default 2%/day (too little history)",
+  "mean": 2.04,
+  "lo": 1.7036092460926298,
+  "hi": 2.442813696594438
+ },
+ {
+  "made": "2026-12-28",
+  "status": "pending",
+  "unit": "per GPU-hour",
+  "kind": "price",
+  "id": "vast_h100_20270127",
+  "label": "H100 on Vast.ai, median, 2027-01-27",
+  "target": {
+   "entity_id": "h100",
+   "metric_id": "gpu_rental_price",
+   "dims": {
+    "provider": "vast_ai",
+    "contract": "marketplace"
+   },
+   "currency": "USD",
+   "period": "2027-01-27"
+  },
+  "method": "Random walk, volatility from a default 2%/day (too little history)",
+  "mean": 2.16,
+  "lo": 1.803821554686314,
+  "hi": 2.5865086199235225
  }
 ]
